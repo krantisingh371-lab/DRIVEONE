@@ -1,0 +1,44 @@
+/**
+ * @license
+ * SPDX-License-Identifier: Apache-2.0
+ */
+
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Bold Typography Theme Palettes */
+  --color-luxury-gold: #F27D26; /* High-contrast performance orange */
+  --color-luxury-bronze: #A64E0F; /* Track exhaust bronze */
+  --color-luxury-sand: #F2F2F2; /* Pure high-contrast paper grey */
+  --color-slate-950: #050505; /* Pitch black canvas */
+}
+
+@layer base {
+  body {
+    background-color: #050505; /* Pitch black canvas */
+    color: #F2F2F2; /* Clean high-contrast grey */
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+/* Custom Scrollbars for refined luxury aesthetic */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #050505;
+}
+::-webkit-scrollbar-thumb {
+  background: #1A1A1A;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #F27D26;
+}

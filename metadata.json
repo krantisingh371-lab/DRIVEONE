@@ -1,0 +1,6 @@
+{
+  "name": "DriveOne",
+  "description": "A premium luxury car marketplace to discover, compare, inquire about, and purchase high-performance vehicles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
